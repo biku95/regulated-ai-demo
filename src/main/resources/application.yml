@@ -1,0 +1,23 @@
+spring:
+  application:
+    name: regulated-ai-demo
+  ai:
+     google:
+       genai:
+         api-key: ${GEMINI_API_KEY}
+         chat:
+           options:
+             model: gemini-2.5-flash
+             max-output-tokens: 512
+
+# Expose Micrometer AI token & latency metrics for Failure #5 (Auditability)
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,metrics
+
+# Required so SimpleLoggerAdvisor prints the sanitized outgoing prompt in your terminal
+logging:
+  level:
+    org.springframework.ai.chat.client.advisor: DEBUG
