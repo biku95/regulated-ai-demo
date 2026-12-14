@@ -4,7 +4,7 @@ Production baseline patterns for shipping LLM workflows inside regulated Java an
 
 > **Companion repository for [Regulated AI Engineering](https://www.youtube.com/@RegulatedAIEngineering) — Episode 1:**  
 > *Spring AI in Production: 5 Things That Break After the Demo*  
-> 📺 **Watch the full architecture walkthrough:** [Spring AI demo](https://youtu.be/tSNPqeMZcew)
+> 📺 **Watch the full architecture walkthrough:** [Spring AI Prod demo](https://youtu.be/bwJERUZv-MU)
 
 ---
 
